@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jescobarS3.Views.Login"
+             Title="Login">
+
+    <VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+
+        <Label Text="Inicio de Sesión"
+               FontSize="25"
+               HorizontalOptions="Center"
+               FontAttributes="Bold"/>
+
+        <Entry x:Name="txtUsuario"
+               Placeholder="Usuario"
+               Keyboard="Default"/>
+
+        <Entry x:Name="txtPassword"
+               Placeholder="Contraseña"
+               IsPassword="True"/>
+
+        <Button Text="Ingresar"
+                Clicked="btnIngresar_Clicked"
+                BackgroundColor="#0078D7"
+                TextColor="White"/>
+
+        <Label x:Name="lblMensaje"
+               TextColor="Red"
+               FontSize="14"
+               HorizontalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>

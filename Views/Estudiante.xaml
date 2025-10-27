@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="jescobarS3.Views.Estudiante"
+             Title="Notas del Estudiante">
+
+    <ScrollView>
+        <Grid Padding="20" RowSpacing="10" ColumnSpacing="10">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <!-- Bienvenida -->
+                <RowDefinition Height="Auto"/>
+                <!-- Encabezado -->
+                <RowDefinition Height="Auto"/>
+                <!-- PARCIAL 1 -->
+                <RowDefinition Height="Auto"/>
+                <!-- Nota seguimiento 1 -->
+                <RowDefinition Height="Auto"/>
+                <!-- Examen 1 -->
+                <RowDefinition Height="Auto"/>
+                <!-- Suma Parcial 1 -->
+                <RowDefinition Height="Auto"/>
+                <!-- PARCIAL 2 -->
+                <RowDefinition Height="Auto"/>
+                <!-- Nota seguimiento 2 -->
+                <RowDefinition Height="Auto"/>
+                <!-- Examen 2 -->
+                <RowDefinition Height="Auto"/>
+                <!-- Suma Parcial 2 -->
+                <RowDefinition Height="Auto"/>
+                <!-- Fecha -->
+                <RowDefinition Height="Auto"/>
+                <!-- Nota final -->
+                <RowDefinition Height="Auto"/>
+                <!-- Estado -->
+                <RowDefinition Height="Auto"/>
+                <!-- Botón -->
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Bienvenida -->
+            <Label x:Name="lblBienvenida"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   Grid.ColumnSpan="2"
+                   Grid.Row="0" />
+
+            <!-- Encabezado -->
+            <Label Text="Sistema de Calificaciones - UISRAEL"
+                   FontSize="Large"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="Blue"
+                   Grid.ColumnSpan="2"
+                   Grid.Row="1" />
+
+            <!-- PARCIAL 1 -->
+            <Label Text="PARCIAL 1"
+                   FontAttributes="Bold"
+                   TextColor="DarkGreen"
+                   Grid.ColumnSpan="2"
+                   Grid.Row="2"
+                   Margin="0,15,0,5"/>
+
+            <Label Text="Nota de seguimiento:" Grid.Row="3" Grid.Column="0"/>
+            <Entry x:Name="notaSeg1" Placeholder="0 - 10" Keyboard="Numeric" Grid.Row="3" Grid.Column="1"/>
+
+            <Label Text="Examen:" Grid.Row="4" Grid.Column="0"/>
+            <Entry x:Name="examen1" Placeholder="0 - 10" Keyboard="Numeric" Grid.Row="4" Grid.Column="1"/>
+
+            <Label Text="Suma Parcial 1:" Grid.Row="5" Grid.Column="0"/>
+            <Label x:Name="lblParcial1" Text="0" BackgroundColor="#FFD580" HorizontalTextAlignment="Center" Grid.Row="5" Grid.Column="1"/>
+
+            <!-- PARCIAL 2 -->
+            <Label Text="PARCIAL 2"
+                   FontAttributes="Bold"
+                   TextColor="DarkGreen"
+                   Grid.ColumnSpan="2"
+                   Grid.Row="6"
+                   Margin="0,15,0,5"/>
+
+            <Label Text="Nota de seguimiento:" Grid.Row="7" Grid.Column="0"/>
+            <Entry x:Name="notaSeg2" Placeholder="0 - 10" Keyboard="Numeric" Grid.Row="7" Grid.Column="1"/>
+
+            <Label Text="Examen:" Grid.Row="8" Grid.Column="0"/>
+            <Entry x:Name="examen2" Placeholder="0 - 10" Keyboard="Numeric" Grid.Row="8" Grid.Column="1"/>
+
+            <Label Text="Suma Parcial 2:" Grid.Row="9" Grid.Column="0"/>
+            <Label x:Name="lblParcial2" Text="0" BackgroundColor="#FFD580" HorizontalTextAlignment="Center" Grid.Row="9" Grid.Column="1"/>
+
+            <!-- Fecha -->
+            <Label Text="Fecha:" Grid.Row="10" Grid.Column="0" />
+            <DatePicker x:Name="datePickerFecha" Grid.Row="10" Grid.Column="1" />
+
+            <!-- Nota final -->
+            <Label Text="Nota final:" Grid.Row="11" Grid.Column="0"/>
+            <Label x:Name="lblNotaFinal" Text="0" BackgroundColor="#C1E1C1" HorizontalTextAlignment="Center" Grid.Row="11" Grid.Column="1"/>
+
+            <!-- Estado -->
+            <Label Text="Estado:" Grid.Row="12" Grid.Column="0"/>
+            <Label x:Name="lblEstado" BackgroundColor="#E0E0E0" HorizontalTextAlignment="Center" Grid.Row="12" Grid.Column="1"/>
+
+            <!-- Botón -->
+            <Button Text="Calcular Nota Final"
+                    FontAttributes="Bold"
+                    BackgroundColor="Blue"
+                    TextColor="White"
+                    Grid.Row="13" Grid.ColumnSpan="2"
+                    Margin="0,20,0,0"
+                    Clicked="OnCalculateClicked"/>
+        </Grid>
+    </ScrollView>
+</ContentPage>
+
+
+
